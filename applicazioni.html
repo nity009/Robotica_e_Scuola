@@ -1,23 +1,229 @@
-<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Una lezione con un robot | Scuola+Robot</title><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">+</span><span>SCUOLA<span class="brand-accent">+ROBOT</span></span></a><button class="menu-toggle" aria-label="Apri menu" aria-expanded="false"><span class="menu-lines" aria-hidden="true"></span></button><nav class="nav"><a href="index.html">Home</a><a href="robotica.html">Robot e scuola</a><a class="active" href="applicazioni.html">Una lezione con un robot</a><a href="impatto.html">Insegnante o aiuto?</a></nav></header>
-<main><section class="page-hero"><span class="eyebrow">02 · IMMAGINARE IL CAMBIAMENTO</span><h1>Come sarebbe una lezione <em>con un robot?</em></h1><p>Immaginiamo una classe in cui l'insegnante lavora insieme a un assistente robotico. La lezione potrebbe diventare più interattiva e adattarsi meglio ai bisogni degli studenti.</p></section>
-<section class="section timeline-section"><div class="section-heading"><span class="eyebrow">UNA GIORNATA POSSIBILE</span><h2>Dalla spiegazione all'esercizio</h2></div><div class="timeline"><article class="timeline-item"><span class="timeline-number">01</span><div><span class="timeline-tag">SPIEGAZIONE</span><h3>Un argomento, più modi per capirlo</h3><p>Il robot potrebbe ripetere una spiegazione con parole più semplici, mostrare un esempio o tradurre un termine. L'insegnante guida la lezione e chiarisce i dubbi più complessi.</p></div></article><article class="timeline-item"><span class="timeline-number">02</span><div><span class="timeline-tag">ESERCITAZIONE</span><h3>Esercizi al ritmo di ciascuno</h3><p>Un assistente digitale potrebbe proporre attività di difficoltà diversa e dare un primo riscontro sulle risposte, aiutando lo studente a capire su cosa esercitarsi.</p></div></article><article class="timeline-item"><span class="timeline-number">03</span><div><span class="timeline-tag">LABORATORIO</span><h3>Imparare facendo</h3><p>Con robot programmabili, gli studenti potrebbero lavorare in gruppo, costruire percorsi, testare comandi e imparare dagli errori.</p></div></article><article class="timeline-item"><span class="timeline-number">04</span><div><span class="timeline-tag">SUPPORTO</span><h3>Più tempo per seguire la classe</h3><p>Se alcune attività ripetitive fossero supportate dalla tecnologia, l'insegnante potrebbe dedicare più tempo al confronto, alle domande e agli studenti che hanno bisogno di aiuto.</p></div></article></div></section>
-<section class="section soft-section"><div class="section-heading"><span class="eyebrow">ESEMPI PER MATERIA</span><h2>La tecnologia in diverse lezioni</h2></div><div class="subject-grid"><div class="subject"><span class="subject-code">MAT</span><div><h3>Matematica</h3><p>Esercizi graduati e spiegazioni passo dopo passo.</p></div></div><div class="subject"><span class="subject-code">LIN</span><div><h3>Lingue</h3><p>Dialoghi di esercitazione e supporto alla pronuncia.</p></div></div><div class="subject"><span class="subject-code">SCI</span><div><h3>Scienze</h3><p>Esperimenti guidati e simulazioni interattive.</p></div></div><div class="subject"><span class="subject-code">INF</span><div><h3>Informatica</h3><p>Programmazione di robot e attività di logica.</p></div></div></div></section>
-<section class="section"><div class="callout"><div><span class="eyebrow">ATTENZIONE</span><h2>Non tutte le risposte automatiche sono corrette.</h2><p>Un sistema intelligente può sbagliare o dare informazioni poco precise. Per questo è importante verificare le risposte e imparare a usare la tecnologia in modo critico.</p></div></div></section>
 
-<section class="section quiz-section">
-  <div class="section-heading">
-    <span class="eyebrow">METTITI ALLA PROVA</span>
-    <h2>Quanto hai capito della robotica a scuola?</h2>
-    <p class="quiz-intro">Rispondi a questa domanda per verificare quello che hai letto.</p>
-  </div>
-  <div class="quiz-box" id="quiz">
-    <p class="quiz-question">Qual è il ruolo più utile di un robot in classe?</p>
-    <label class="quiz-option"><input type="radio" name="quiz-answer" value="a"> Sostituire completamente l'insegnante.</label>
-    <label class="quiz-option"><input type="radio" name="quiz-answer" value="b"> Affiancare l'insegnante in alcune attività.</label>
-    <label class="quiz-option"><input type="radio" name="quiz-answer" value="c"> Decidere da solo cosa devono studiare gli studenti.</label>
-    <button class="button quiz-button" id="check-answer" type="button">Controlla la risposta</button>
-    <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
-  </div>
-</section>
-<div class="page-nav"><a href="robotica.html">← Robot e scuola</a><a class="button" href="impatto.html">Prossima pagina →</a></div></main><footer><span>SCUOLA+ROBOT</span><span>Un progetto sul futuro dell'apprendimento</span></footer><script src="js/script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una lezione con un robot | Scuola+Robot</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">+</span>
+            <span>
+                SCUOLA<span class="brand-accent">+ROBOT</span>
+            </span>
+        </a>
+        <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">
+            <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="robotica.html">Robot e scuola</a>
+            <a class="active" href="applicazioni.html">Una lezione con un robot</a>
+            <a href="impatto.html">Insegnante o aiuto?</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INTRODUZIONE -->
+        <section class="page-hero">
+            <span class="eyebrow">
+                02 · IMMAGINARE IL CAMBIAMENTO
+            </span>
+            <h1>
+                Come sarebbe una lezione <em>con un robot?</em>
+            </h1>
+            <p>
+                Immaginiamo una classe in cui l'insegnante lavora insieme
+                a un assistente robotico. La lezione potrebbe diventare
+                più interattiva e adattarsi meglio ai bisogni degli studenti.
+            </p>
+        </section>
+
+        <!-- LE FASI DELLA LEZIONE -->
+        <section class="section timeline-section">
+            <div class="section-heading">
+                <span class="eyebrow">UNA GIORNATA POSSIBILE</span>
+                <h2>Dalla spiegazione all'esercizio</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <span class="timeline-number">01</span>
+                    <div>
+                        <span class="timeline-tag">SPIEGAZIONE</span>
+                        <h3>Un argomento, più modi per capirlo</h3>
+                        <p>
+                            Il robot potrebbe ripetere una spiegazione con
+                            parole più semplici, mostrare un esempio o tradurre
+                            un termine. L'insegnante guida la lezione e
+                            chiarisce i dubbi più complessi.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="timeline-number">02</span>
+                    <div>
+                        <span class="timeline-tag">ESERCITAZIONE</span>
+                        <h3>Esercizi al ritmo di ciascuno</h3>
+                        <p>
+                            Un assistente digitale potrebbe proporre attività
+                            di difficoltà diversa e dare un primo riscontro
+                            sulle risposte, aiutando lo studente a capire
+                            su cosa esercitarsi.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="timeline-number">03</span>
+                    <div>
+                        <span class="timeline-tag">LABORATORIO</span>
+                        <h3>Imparare facendo</h3>
+                        <p>
+                            Con robot programmabili, gli studenti potrebbero
+                            lavorare in gruppo, costruire percorsi, testare
+                            comandi e imparare dagli errori.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <span class="timeline-number">04</span>
+                    <div>
+                        <span class="timeline-tag">SUPPORTO</span>
+                        <h3>Più tempo per seguire la classe</h3>
+                        <p>
+                            Se alcune attività ripetitive fossero supportate
+                            dalla tecnologia, l'insegnante potrebbe dedicare
+                            più tempo al confronto, alle domande e agli
+                            studenti che hanno bisogno di aiuto.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ESEMPI PER MATERIA -->
+        <section class="section soft-section">
+            <div class="section-heading">
+                <span class="eyebrow">ESEMPI PER MATERIA</span>
+                <h2>La tecnologia in diverse lezioni</h2>
+            </div>
+            <div class="subject-grid">
+                <div class="subject">
+                    <span class="subject-code">MAT</span>
+                    <div>
+                        <h3>Matematica</h3>
+                        <p>
+                            Esercizi graduati e spiegazioni passo dopo passo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="subject">
+                    <span class="subject-code">LIN</span>
+                    <div>
+                        <h3>Lingue</h3>
+                        <p>
+                            Dialoghi di esercitazione e supporto alla pronuncia.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="subject">
+                    <span class="subject-code">SCI</span>
+                    <div>
+                        <h3>Scienze</h3>
+                        <p>
+                            Esperimenti guidati e simulazioni interattive.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="subject">
+                    <span class="subject-code">INF</span>
+                    <div>
+                        <h3>Informatica</h3>
+                        <p>
+                            Programmazione di robot e attività di logica.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATTENZIONE -->
+        <section class="section">
+            <div class="callout">
+                <div>
+                    <span class="eyebrow">ATTENZIONE</span>
+                    <h2>
+                        Non tutte le risposte automatiche sono corrette.
+                    </h2>
+                    <p>
+                        Un sistema intelligente può sbagliare o dare
+                        informazioni poco precise. Per questo è importante
+                        verificare le risposte e imparare a usare la
+                        tecnologia in modo critico.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="section quiz-section">
+            <div class="section-heading">
+                <span class="eyebrow">METTITI ALLA PROVA</span>
+                <h2>
+                    Quanto hai capito della robotica a scuola?
+                </h2>
+                <p class="quiz-intro">
+                    Rispondi a questa domanda per verificare quello che hai letto.
+                </p>
+            </div>
+
+            <div class="quiz-box" id="quiz">
+                <p class="quiz-question">
+                    Qual è il ruolo più utile di un robot in classe?
+                </p>
+                <label class="quiz-option">
+                    <input type="radio" name="quiz-answer" value="a">
+                    Sostituire completamente l'insegnante.
+                </label>
+
+                <label class="quiz-option">
+                    <input type="radio" name="quiz-answer" value="b">
+                    Affiancare l'insegnante in alcune attività.
+                </label>
+                <label class="quiz-option">
+                    <input type="radio" name="quiz-answer" value="c">
+                    Decidere da solo cosa devono studiare gli studenti.
+                </label>
+                <button class="button quiz-button" id="check-answer" type="button">
+                    Controlla la risposta
+                </button>
+                <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- NAVIGAZIONE TRA LE PAGINE -->
+        <div class="page-nav">
+            <a href="robotica.html">
+                ← Robot e scuola
+            </a>                               
+            <a class="button" href="impatto.html">
+                Prossima pagina →
+            </a>           
+        </div>
+    </main>
+
+    <footer>
+        <span>SCUOLA+ROBOT</span>
+        <span>Un progetto sul futuro dell'apprendimento</span>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
