@@ -1,0 +1,19 @@
+SCUOLA+ROBOT - La scuola del futuro
+
+Il sito risponde alla domanda: "Come cambierebbero lo studio e le lezioni? Un robot può essere un buon insegnante o solo un aiuto?"
+
+Pagine:
+- index.html: Home e presentazione del progetto
+- robotica.html: cosa sono i robot educativi e come possono essere usati a scuola
+- applicazioni.html: esempi di una possibile lezione con un robot
+- impatto.html: confronto tra robot e insegnante, vantaggi, rischi e conclusione
+
+Per aprire il sito, estrai la cartella e apri index.html con un browser.
+Non servono database, PHP o installazioni. Il sito usa un font online, ma funziona anche senza connessione con un font alternativo.
+
+
+AGGIORNAMENTO
+- Rimossi i caratteri emoji dalle pagine.
+- Aggiunte illustrazioni CSS al posto delle emoji.
+- Aggiunto un quiz interattivo nella pagina applicazioni.html.
+- Il quiz e il menu mobile sono gestiti da js/script.js.
